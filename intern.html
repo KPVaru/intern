@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraStream Digital | Creative Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80'); background-size: cover; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="fixed w-full z-50 bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">AuraStream</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600">Home</a>
+                <a href="#about" class="hover:text-blue-600">About</a>
+                <a href="#services" class="hover:text-blue-600">Services</a>
+                <a href="#contact" class="hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Elevate Your Digital Presence</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">We blend art and technology to help brands grow in a digital-first world.</p>
+            <a href="#services" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-bold transition">View Our Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team working" class="rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-4xl font-bold mb-6">Innovative Minds, Driven by Results</h2>
+                <p class="text-gray-600 mb-4">Founded in 2018, AuraStream Digital has been at the forefront of the digital revolution. We don't just build websites; we build experiences that resonate with your audience.</p>
+                <p class="text-gray-600">Our team consists of designers, developers, and strategists who are passionate about pushing the boundaries of what's possible online.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">What We Do</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-blue-600 mb-4 text-3xl">🌐</div>
+                    <h3 class="text-xl font-bold mb-2">Web Design</h3>
+                    <p class="text-gray-600 mb-4">User-centric designs that convert visitors into customers.</p>
+                    <a href="service-detail.html" class="text-blue-600 font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-blue-600 mb-4 text-3xl">📱</div>
+                    <h3 class="text-xl font-bold mb-2">App Development</h3>
+                    <p class="text-gray-600">High-performance mobile apps for iOS and Android.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-blue-600 mb-4 text-3xl">📈</div>
+                    <h3 class="text-xl font-bold mb-2">SEO Strategy</h3>
+                    <p class="text-gray-600">Climb the rankings and get noticed by the right people.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-blue-600 mb-4 text-3xl">🎨</div>
+                    <h3 class="text-xl font-bold mb-2">Branding</h3>
+                    <p class="text-gray-600">Cohesive visual identities that tell your unique story.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-bold text-center mb-12">Get In Touch</h2>
+            <form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <input type="text" placeholder="Your Name" class="p-4 border border-gray-300 rounded-lg focus:outline-blue-600" required>
+                <input type="email" placeholder="Email Address" class="p-4 border border-gray-300 rounded-lg focus:outline-blue-600" required>
+                <textarea placeholder="Tell us about your project" class="p-4 border border-gray-300 rounded-lg focus:outline-blue-600 md:col-span-2 h-32" required></textarea>
+                <button type="submit" class="bg-blue-600 text-white font-bold py-4 rounded-lg hover:bg-blue-700 transition md:col-span-2">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <p class="mb-6 md:mb-0">© 2026 AuraStream Digital. All rights reserved.</p>
+            <div class="flex space-x-6">
+                <a href="#home" class="hover:text-blue-400">Home</a>
+                <a href="#about" class="hover:text-blue-400">About</a>
+                <a href="#services" class="hover:text-blue-400">Services</a>
+                <a href="#contact" class="hover:text-blue-400">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
